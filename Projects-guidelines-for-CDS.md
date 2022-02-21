@@ -43,6 +43,7 @@ A story is done, if and only if :
 
 ## Git process
 ### Git flow
+- For each story for which we need to change the code a branch needs to be created.
 ### Creating a pull request
 ### What to do in case of conflict
 ## Style guide lines 
