@@ -42,6 +42,9 @@ A story is done, if and only if :
 - All the tasks are done 
 
 ## Git process
+### Git flow
+### Creating a pull request
+### What to do in case of conflict
 ## Style guide lines 
 ### Writing stories
 ### Writing code
