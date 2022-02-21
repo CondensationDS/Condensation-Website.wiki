@@ -27,11 +27,11 @@ The dev team defines and describes the tasks within stories:
 ## The board
 The board helps the dev team to visualize the progress of the work. It is made of 5 columns:
 - A backlog column gathering all waiting items 
-- A ToDo column gathering the stories in the current sprint
+- A ToDo column gathering the stories in the current sprint (work time period --> to be defined)
 - A In process column gathering stories that are currently worked on
 - A Done column gathering the stories that are finished
 - An Abandoned column gathering the stories that are cancelled.
-- Stories for a current sprint are dragged in the todo column at the beginning of a sprint. 
+- Stories for a current sprint are dragged in the todo column at the beginning of a sprint (work time period --> to be defined). 
 - Stories can be abandoned if they become obsolete.
 - A story is done if it respects the definition of done. 
 
