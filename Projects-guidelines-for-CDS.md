@@ -8,6 +8,8 @@ The dev team follows Scrum’s main work principles:
 - **Inspection:** the team inspects the work and the process regularly in order to adjust it if necessary.
 - **Adapation:** the team makes changes in the process if necessary in order to improve the team’s work. 
 
+The team is composed of developers and a PO (project owner). The developers are achieving the work. The PO is responsible for organizing and keeping up to date the backlog (see explanation below).
+
 ## The backlog
 The dev team bases their work on a shared "todo list" called the backlog:
 - All the work that needs to be done is described in the backlog.
