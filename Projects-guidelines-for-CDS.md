@@ -1,30 +1,28 @@
-# Contributing guidelines
-
-## Links to CDS projects
+# Links to CDS projects
 * [GitHub Project](https://github.com/orgs/CondensationDS/projects/1) -->  will be deprecated
 * [CDS-Website project](https://github.com/orgs/CondensationDS/projects/2/views/1)
 
-## Dev team
+# Dev team
 The dev team follows Scrum’s main work principles:
 - **Transparency:** the work and the progress of the team must be clear and understood by the team members.
 - **Inspection:** the team inspects the work and the process regularly in order to adjust it if necessary.
 - **Adapation:** the team makes changes in the process if necessary in order to improve the team’s work. 
 
-### The backlog
+## The backlog
 The dev team bases their work on a shared "todo list" called the backlog:
 - All the work that needs to be done is described in the backlog.
 - The work is cut down into pieces called stories. A story describes clearly a set of related tasks that need to be done together.
 - The backlog is constantly evolving: items in the backlog are added, removed, refined or done.
 - Anybody in the team can add or refine work in the backlog. But only one person is responsible for its final organization (usually the PO).
 
-### The stories
+## The stories
 The dev team defines and describes the tasks within stories: 
 - The stories are shared between the members of the dev team. 
 - One person is assigned to a story but the whole team is accountable for all the stories. 
 - The stories are written following a guideline in order to make them as clear and transparent as possible. 
 - The guideline can be adapted if necessary.
 
-### The board
+## The board
 The board helps the dev team to visualize the progress of the work. It is made of 5 columns:
 - A backlog column gathering all waiting items 
 - A ToDo column gathering the stories in the current sprint
@@ -35,17 +33,16 @@ The board helps the dev team to visualize the progress of the work. It is made o
 - Stories can be abandoned if they become obsolete.
 - A story is done if it respects the definition of done. 
 
-### Definition of done
+## Definition of done
 The dev team defines a definition of done in order to make sure that the work done is meeting the expectations. 
 A story is done, if and only if : 
 - All the acceptance criteria are respected
 - All the tasks are done 
 
-### Git process
-### Style guide lines 
-**Writing stories**
-
-**Writing code**
-## External contributors 
-### Reporting bug
-### Making pull requests
+## Git process
+## Style guide lines 
+### Writing stories
+### Writing code
+# External contributors 
+## Reporting bug
+## Making pull requests
