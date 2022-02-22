@@ -46,7 +46,8 @@ A story is done, if and only if :
 - For each story for which we need to change the code a branch needs to be created. Here is the syntaxe for the branch name : 
   - For features : feature/TicketID_a_name_that_describes_the_story_purpose
   - For bugs : bugFix/TicketID_a_name_that_describes_the_story_purpose
-- The development is done on this new branch. It is important to limit the number of commits in order to keep a clean git tree. Only things that are working are commited. 
+- The development is done on this new branch. It is important to limit the number of commits in order to keep a clean git tree. Only things that are working are commited.
+- If there is a conflict while pushing, the main branch is merged into the current branch (and not the opposite). Then, the conflict can be resolved on the current branch. Finally the code can be commited pushed again. 
 ### Creating a pull request
 When the development is done on a branch, a pull request is created as follow :
 - A description explains any point that can be difficult to understand for the reviewers 
