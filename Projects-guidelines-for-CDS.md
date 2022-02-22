@@ -49,7 +49,7 @@ A story is done, if and only if :
 - The development is done on this new branch. It is important to limit the number of commits in order to keep a clean git tree. Only things that are working are commited. 
 ### Creating a pull request
 When the development is done on a branch, a pull request is created as follow :
-- A description explains any point that an be difficult to understand for the reviewers 
+- A description explains any point that can be difficult to understand for the reviewers 
 - 1 reviewer is assigned for small stories, 2 can be assigned for bigger ones
 - The pull request is linked to the story
 - The last person to approve the PR also merges into the main branch
