@@ -43,8 +43,15 @@ A story is done, if and only if :
 
 ## Git process
 ### Git flow
-- For each story for which we need to change the code a branch needs to be created.
+- For each story for which we need to change the code a branch needs to be created. Here is the syntaxe for the branch name : 
+  - For features : feature/TicketID_a_name_that_describes_the_story_purpose
+  - For bugs : bugFix/TicketID_a_name_that_describes_the_story_purpose
+- The development is done on this new branch. It is important to limit the number of commits in order to keep a clean git tree. Only things that are working are commited. 
 ### Creating a pull request
+When the development is done on a branch, a pull request can be made.
+- The 
+- The pull request is linked to 
+
 ### What to do in case of conflict
 ## Style guide lines 
 ### Writing stories
