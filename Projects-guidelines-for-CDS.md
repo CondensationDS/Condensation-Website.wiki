@@ -48,9 +48,12 @@ A story is done, if and only if :
   - For bugs : bugFix/TicketID_a_name_that_describes_the_story_purpose
 - The development is done on this new branch. It is important to limit the number of commits in order to keep a clean git tree. Only things that are working are commited. 
 ### Creating a pull request
-When the development is done on a branch, a pull request can be made.
-- The 
-- The pull request is linked to 
+When the development is done on a branch, a pull request is created as follow :
+- A description explains any point that an be difficult to understand for the reviewers 
+- 1 reviewer is assigned for small stories, 2 can be assigned for bigger ones
+- The pull request is linked to the story
+- The last person to approve the PR also merges into the main branch
+- The branch can be deleted after merging
 
 ### What to do in case of conflict
 ## Style guide lines 
