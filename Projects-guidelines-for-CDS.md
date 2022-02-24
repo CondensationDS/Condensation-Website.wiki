@@ -47,7 +47,6 @@ A story is done, if and only if :
   - For features : feature/TicketID_a_name_that_describes_the_story_purpose
   - For bugs : bugFix/TicketID_a_name_that_describes_the_story_purpose
 - The development is done on this new branch. It is important to limit the number of commits in order to keep a clean git tree. Only things that are working are commited.
-- If there is a conflict while pushing, the main branch is merged into the current branch (and not the opposite). Then, the conflict can be resolved on the current branch. Finally the code can be commited and pushed again. 
 ### Creating a pull request
 When the development is done on a branch, a pull request is created as follow :
 - A description explains any point that can be difficult to understand for the reviewers 
@@ -57,6 +56,8 @@ When the development is done on a branch, a pull request is created as follow :
 - The branch can be deleted after merging
 
 ### What to do in case of conflict
+- Github allows to fix the conflict directly in the platform, and commit there.
+- Another solution is to merge the main branch into the current branch (and not the opposite). Then, the conflict can be resolved on the current branch. Finally the code can be commited and pushed again. 
 ## Style guide lines 
 ### Writing stories
 ### Writing code
